@@ -1,0 +1,42 @@
+[
+    {
+        "no": 1,
+        "eng": "Which of the following descriptions of the image is incorrect?\n- (1) Many people are seated in a large indoor space.\n- (2) All of them are using laptops.\n- (3) Lights are installed on the ceiling.\n- (4) People are sitting at tables.",
+        "img": "busan_dive.jpg"
+    },
+    {
+        "no": 2,
+        "eng": "Which of the following descriptions of the image is incorrect?\n\n- (1) There is a large yellow sculpture visible.\n- (2) The building has the words \"Local Stitch\" on it.\n- (3) The sculpture is green.\n- (4) The image contains a building with many windows.",
+        "img": "local_stitch.jpg"
+    },
+    {
+        "no": 3,
+        "eng": "Which of the following descriptions of the image is incorrect?\n- (1) There is a yellow section on the wall of the café.\n- (2) A barista is working behind the counter.\n- (3) All the tables are occupied by customers.\n- (4) Trees are visible next to the windows.",
+        "img": "local_stitch_terrarosa.jpg"
+    },
+    {
+        "no": 4,
+        "eng": "Which of the following descriptions of the image is incorrect?\n- (1) The exterior wall of the building is made of bricks.\n- (2) The interior of a café is visible through the first-floor windows.\n- (3) There is an orange cone in front of the building.\n- (4) There is a garden on the roof of the building.",
+        "img": "mangwon.jpg"
+    },
+    {
+        "no": 5,
+        "eng": "Which of the following descriptions of the image is incorrect?\n- (1) Various types of bread are displayed.\n- (2) Two staff members are facing the same direction.\n- (3) Price tags are attached to the glass.\n- (4) All the bread is packaged.",
+        "img": "mangwon_bakery.jpg"
+    },
+    {
+        "no": 6,
+        "eng": "Which of the following descriptions of the image is incorrect?\n\n- (1) People are doing construction work outside a building.\n- (2) There is a bakery sign visible.\n- (3) The building on the right is a cafe.\n- (4) There are tools on the ground.",
+        "img": "sangam_interior.jpg"
+    },
+    {
+        "no": 7,
+        "eng": "Which of the following descriptions of the image is incorrect?\n- (1) It shows people sitting in a restaurant having a conversation.\n- (2) It is a wide indoor space with a wooden floor.\n- (3) People are dining outside the windows.\n- (4) There are multiple tables and chairs arranged.",
+        "img": "seolleung_terrarosa.jpg"
+    },
+    {
+        "no": 8,
+        "eng": "Which of the following descriptions of the image is incorrect?\n- (1) People are gathered next to a large bus.\n- (2) A tall building is visible behind the bus.\n- (3) People are buying bread inside a store.\n- (4) One person is on a phone call.",
+        "img": "stanford_coffee.jpg"
+    }
+]

@@ -1,0 +1,28 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[oc]
+*.pyc
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+
+# Output / generated files
+output/
+audio/
+*.mp3
+*.mp4
+*.wav
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
